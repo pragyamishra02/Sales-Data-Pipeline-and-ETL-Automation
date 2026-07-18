@@ -1,0 +1,214 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="utf-8">
+        <style>
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background-color: #F8FAFC;
+                color: #1E293B;
+                margin: 0;
+                padding: 0;
+            }
+            .container {
+                max-width: 650px;
+                margin: 30px auto;
+                background-color: #FFFFFF;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+                overflow: hidden;
+                border: 1px solid #E2E8F0;
+            }
+            .header {
+                background-color: #1B365D;
+                padding: 30px 20px;
+                text-align: center;
+                color: #FFFFFF;
+            }
+            .header h1 {
+                margin: 0;
+                font-size: 24px;
+                font-weight: 700;
+                letter-spacing: 0.5px;
+            }
+            .header p {
+                margin: 5px 0 0 0;
+                font-size: 14px;
+                opacity: 0.8;
+            }
+            .content {
+                padding: 30px 25px;
+            }
+            .intro {
+                font-size: 15px;
+                line-height: 1.6;
+                color: #475569;
+                margin-bottom: 25px;
+            }
+            .kpi-grid {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 30px;
+            }
+            .kpi-card {
+                background-color: #F1F5F9;
+                border: 1px solid #E2E8F0;
+                padding: 15px;
+                border-radius: 6px;
+                text-align: center;
+            }
+            .kpi-title {
+                font-size: 11px;
+                font-weight: bold;
+                color: #64748B;
+                text-transform: uppercase;
+                margin-bottom: 5px;
+            }
+            .kpi-val {
+                font-size: 20px;
+                font-weight: bold;
+                color: #1B365D;
+            }
+            .table-title {
+                font-size: 16px;
+                font-weight: bold;
+                color: #1B365D;
+                margin: 20px 0 10px 0;
+                border-bottom: 2px solid #1B365D;
+                padding-bottom: 5px;
+            }
+            .data-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 30px;
+                font-size: 14px;
+            }
+            .data-table th {
+                background-color: #5C768D;
+                color: #FFFFFF;
+                text-align: left;
+                padding: 10px;
+                font-weight: bold;
+            }
+            .footer {
+                background-color: #F1F5F9;
+                padding: 20px;
+                text-align: center;
+                font-size: 12px;
+                color: #64748B;
+                border-top: 1px solid #E2E8F0;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>Executive Sales Performance Report</h1>
+                <p>Automated Data Delivery Service | 2026-07-13 02:31:05</p>
+            </div>
+            <div class="content">
+                <p class="intro">
+                    Dear Team,<br><br>
+                    Please find attached the automated, comprehensive <b>Executive Sales Report</b> containing raw transaction logs, cleaned details, KPI dashboards, product category analytics, and state-wise performance breakdowns.
+                    Below is an executive summary of key performance indicators:
+                </p>
+                
+                <!-- KPI Dashboard Cards -->
+                <table class="kpi-grid" cellpadding="10">
+                    <tr>
+                        <td width="50%">
+                            <div class="kpi-card">
+                                <div class="kpi-title">Total Revenue</div>
+                                <div class="kpi-val">$8,069,359.08</div>
+                            </div>
+                        </td>
+                        <td width="50%">
+                            <div class="kpi-card">
+                                <div class="kpi-title">Total Profit</div>
+                                <div class="kpi-val" style="color: #00A896;">$1,956,208.77</div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="kpi-card">
+                                <div class="kpi-title">Profit Margin</div>
+                                <div class="kpi-val">24.2%</div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="kpi-card">
+                                <div class="kpi-title">Average Order Value</div>
+                                <div class="kpi-val">$1,075.91</div>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div class="kpi-card">
+                                <div class="kpi-title">Total Orders</div>
+                                <div class="kpi-val">7,500</div>
+                            </div>
+                        </td>
+                        <td>
+                            <div class="kpi-card">
+                                <div class="kpi-title">Total Units Sold</div>
+                                <div class="kpi-val">27,805</div>
+                            </div>
+                        </td>
+                    </tr>
+                </table>
+                
+                <div class="table-title">Performance by Product Category</div>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th style="text-align: left;">Category</th>
+                            <th style="text-align: right;">Revenue</th>
+                            <th style="text-align: right;">Profit</th>
+                            <th style="text-align: right;">Margin</th>
+                            <th style="text-align: right;">Units Sold</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: left; font-weight: bold; color: #1B365D;">Technology</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">$5,726,661.87</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right; color: #00A896;">$1,361,347.88</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">23.8%</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">9,717</td>
+        </tr>
+        
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: left; font-weight: bold; color: #1B365D;">Furniture</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">$2,195,082.54</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right; color: #00A896;">$529,791.97</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">24.1%</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">9,664</td>
+        </tr>
+        
+        <tr>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: left; font-weight: bold; color: #1B365D;">Office Supplies</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">$147,614.67</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right; color: #00A896;">$65,068.92</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">44.1%</td>
+            <td style="padding: 10px; border-bottom: 1px solid #E2E8F0; text-align: right;">8,424</td>
+        </tr>
+        
+                    </tbody>
+                </table>
+                
+                <p class="intro" style="margin-top: 20px;">
+                    Please open the attached Excel spreadsheet to access raw sheets, individual tables, customer segments, product lists, and dynamic conditional formatted matrices.
+                </p>
+            </div>
+            <div class="footer">
+                <p>This is an automated report generated by the SQL Analytics Pipeline. Please do not reply directly to this email.</p>
+                <p>&copy; 2026 Data Analytics Automation Engine.</p>
+            </div>
+        </div>
+    </body>
+    </html>
+    
